@@ -1,0 +1,326 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.main {
+    display: flex;
+}
+
+.main .left {
+    width: 500px;
+    height: 100vh;
+    background-color: rgb(255, 137, 255);
+}
+
+.main .left .date {
+    font-size: 200px;
+    font-weight: bold;
+    padding-left: 130px;
+    padding-top: 100px;
+
+}
+
+.main .left .day {
+    padding-left: 155px;
+    font-size: 30px;
+    padding-bottom: 40px;
+
+}
+
+.main .left .heading {
+    font-weight: bold;
+    font-size: 30px;
+    padding-left: 20px;
+    padding-bottom: 15px;
+}
+
+.main .left .event {
+    display: flex;
+    padding-left: 20px;
+    gap: 20px;
+    padding-bottom: 60px;
+ 
+   
+}
+
+.main .left .event .line {
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    border-radius: 50%;
+    margin-top: 5px;  
+
+}
+
+.main .left .event .bd {
+    font-size: 20px;
+ text-align: center;
+    justify-content: center;
+    display: flex;
+    font-style: italic;
+}
+.main .left .btn{
+       margin-left: 40px;
+       background-color: blueviolet;
+       width:300px;
+       height: 70px;
+       font-size: 20px;
+       font-weight: bold;
+}
+
+
+.main .right {
+    width: 1100px;
+    height: 100vh;
+    background-color: white;
+}
+
+.main .right .year{
+    padding-top: 30px;
+    padding-left: 900px;
+    font-weight: bold;
+    font-size: 40px;
+    padding-bottom: 30px;
+}
+.main .right .month{
+    display: flex;
+    padding-left: 90px;
+    gap: 30px;
+    padding-bottom: 10px;
+}
+.main .right .month .m1{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m2{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m3{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m4{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m5{
+    font-weight: bold;
+    font-size: 20px;
+    color: blueviolet;
+}
+.main .right .month .m6{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m7{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m8{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m9{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m10{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m11{
+    font-weight: bold;
+    font-size: 20px;
+}
+.main .right .month .m12{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.main .right .line{
+    width: 800px;
+    height: 3px;
+    background-color: blueviolet;
+    margin-left: 70px;
+    
+}
+.main .right .week{
+    margin-top: 10px;
+    display: flex;
+    gap: 50px;
+    margin-left: 90px;
+    padding-bottom: 50px;
+}
+.main .right .week .w1{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w2{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w3{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w4{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w5{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w6{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .week .w7{
+    font-size: 30px;
+    font-weight: bold;
+}
+.main .right .row1{
+    display: flex;
+    gap: 85px;
+    margin-left: 90px;
+    padding-bottom: 40px;
+}
+.main .right .row1 .d1{
+    font-size: 30px;
+}
+.main .right .row1 .d2{
+    font-size: 30px;
+}
+.main .right .row1 .d3{
+    font-size: 30px;
+}
+.main .right .row1 .d4{
+    font-size: 30px;
+}
+.main .right .row1 .d5{
+    font-size: 30px;
+}
+.main .right .row1 .d6{
+    font-size: 30px;
+}
+.main .right .row1 .d7{
+    font-size: 30px;
+}
+.main .right .row2{
+    display: flex;
+    gap: 85px;
+    margin-left: 90px;
+ padding-bottom: 40px;
+}
+.main .right .row2 .d8{
+    font-size: 30px;
+}
+.main .right .row2 .d9{
+    font-size: 30px;
+}
+.main .right .row2 .d10{
+    font-size: 30px;
+}
+.main .right .row2 .d11{
+    font-size: 30px;
+}
+.main .right .row2 .d12{
+    font-size: 30px;
+}
+.main .right .row2 .d13{
+    font-size: 30px;
+}
+.main .right .row2 .d14{
+    font-size: 30px;
+}
+.main .right .row3{
+    display: flex;
+    gap: 85px;
+    margin-left: 90px;
+     padding-bottom: 40px;
+}
+.main .right .row3 .d15{
+    font-size: 30px;
+}
+.main .right .row3 .d16{
+    font-size: 30px;
+}
+.main .right .row3 .d17{
+    font-size: 30px;
+    background-color: blueviolet;
+
+    padding: 5px;
+    border-radius: 10px;
+}
+.main .right .row3 .d18{
+    font-size: 30px;
+}
+.main .right .row3 .d19{
+    font-size: 30px;
+}
+.main .right .row3 .d20{
+    font-size: 30px;
+}
+.main .right .row3 .d21{
+    font-size: 30px;
+}
+.main .right .row4{
+    display: flex;
+    gap: 85px;
+    margin-left: 90px;
+     padding-bottom: 40px;
+}
+.main .right .row4 .d22{
+    font-size: 30px;
+}
+.main .right .row4 .d23{
+    font-size: 30px;
+}
+.main .right .row4 .d24{
+    font-size: 30px;
+}
+.main .right .row4 .d25{
+    font-size: 30px;
+}
+.main .right .row4 .d26{
+    font-size: 30px;
+}
+.main .right .row4 .d27{
+    font-size: 30px;
+}
+.main .right .row4 .d28{
+    font-size: 30px;
+}
+.main .right .row5{
+    display: flex;
+    gap: 85px;
+    margin-left: 90px;
+    
+}
+.main .right .row5 .d29{
+    font-size: 30px;
+}
+.main .right .row5 .d30{
+    font-size: 30px;
+}
+.main .right .row5 .d31{
+    font-size: 30px;
+}
+.main .right .row5 .d01{
+    font-size: 30px;
+    color: gray;
+}
+.main .right .row5 .d02{
+    font-size: 30px;
+    color: gray;
+}
+.main .right .row5 .d03{
+    font-size: 30px;
+    color: gray;
+}
+.main .right .row5 .d04{
+    font-size: 30px;
+    color: gray;
+}
